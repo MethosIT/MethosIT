@@ -10,12 +10,13 @@ const menuIds = [
   '1LzRrm82oe7Vpv4HYkn-FJ4haHvLDzsjA',
   '1qCiwczPa95gq5gEGBsM1IMCdO4KlREXV',
   '1u6ZBHdsba8s25tFmrd4q3hnHbIrCjOqE',
+  '1rYeSUWd8Tha_-h-Y-QTAlaONy2tMpYe4',
 ];
 
 for (const route of ['menu/index.html', 'listini/index.html']) {
-  test(`${route} keeps the four direct menu links usable without JavaScript or an iframe`, () => {
+  test(`${route} keeps the five direct menu links usable without JavaScript or an iframe`, () => {
     const html = read(route);
-    assert.equal((html.match(/class="menu-button"/g) || []).length, 4);
+    assert.equal((html.match(/class="menu-button"/g) || []).length, 5);
     for (const id of menuIds) assert.ok(html.includes(id));
     assert.doesNotMatch(html, /<iframe|http-equiv="refresh"/i);
     assert.match(html, /<h1\b/);

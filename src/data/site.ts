@@ -34,13 +34,18 @@ export const menuLinks = [
     href: "https://drive.google.com/uc?export=view&id=1LzRrm82oe7Vpv4HYkn-FJ4haHvLDzsjA",
   },
   {
-    label: "Dalle 22:00 all'01:00",
+    label: "Dalle 22:00 alle 24:00",
     subtitle: "Listino Serale",
     href: "https://drive.google.com/uc?export=view&id=1qCiwczPa95gq5gEGBsM1IMCdO4KlREXV",
   },
   {
-    label: "Dalle 01:00",
+    label: "Dalle 24:00 alle 02:00",
     subtitle: "Listino Notturno",
     href: "https://drive.google.com/uc?export=view&id=1u6ZBHdsba8s25tFmrd4q3hnHbIrCjOqE",
+  },
+  {
+    label: "Dalle 02:00",
+    subtitle: "Listino Notte Fonda",
+    href: "https://drive.google.com/uc?export=view&id=1rYeSUWd8Tha_-h-Y-QTAlaONy2tMpYe4",
   },
 ] as const;
