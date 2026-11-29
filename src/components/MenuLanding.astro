@@ -17,7 +17,7 @@ import { menuLinks } from "../data/site";
           <span class="menu-name">{menu.subtitle.replace("Listino ", "")}</span>
           <small>{menu.label}</small>
         </span>
-        <span class="menu-arrow" aria-hidden="true">↗</span>
+
       </a>
     ))}
   </div>
@@ -32,16 +32,15 @@ import { menuLinks } from "../data/site";
   .menu-header { display: flex; align-items: center; justify-content: space-between; padding-bottom: 1rem; border-bottom: 1px solid #d8bc8b33; }
   .logo { width: 116px; height: auto; display: block; }
   .eyebrow { color: #d8bc8b; font-size: .625rem; font-weight: 700; letter-spacing: .2em; }
-  .intro { margin: 1.2rem 0; }
+  .intro { margin: 1.2rem 0; text-align: center; }
   h1 { margin: 0 0 .65rem; font-size: clamp(1.9rem, 7.5vw, 2.7rem); line-height: 1.05; letter-spacing: -.055em; font-weight: 800; }
   .intro p { margin: 0; color: #c5c0b8; font-size: .8rem; line-height: 1.6; }
   .intro strong { color: #d8bc8b; font-weight: 600; }
   .menu-grid { display: grid; gap: .55rem; }
-  .menu-button { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 68px; padding: .75rem 1rem; border: 1px solid #d8bc8b40; border-radius: 4px; background: #15120f; color: #f3efe7; text-decoration: none; transition: background .18s ease, border-color .18s ease; }
+  .menu-button { display: flex; align-items: center; justify-content: center; text-align: center; gap: 1rem; min-height: 68px; padding: .75rem 1rem; border: 1px solid #d8bc8b40; border-radius: 18px; background: linear-gradient(120deg, #201a14, #15120f); color: #f3efe7; text-decoration: none; transition: background .18s ease, border-color .18s ease; }
   .menu-button:hover, .menu-button:focus-visible { background: #241e16; border-color: #d8bc8b; }
   .menu-name { display: block; font-size: 1rem; font-weight: 600; }
   .menu-button small { display: block; margin-top: .25rem; font-size: .75rem; color: #d8bc8b; }
-  .menu-arrow { font-size: 1.35rem; color: #d8bc8b; }
   .site-link { display: flex; align-items: center; justify-content: center; gap: .75rem; min-height: 44px; margin-top: .75rem; color: #c5c0b8; font-size: .75rem; text-underline-offset: 4px; }
   .site-link:hover { color: #f3efe7; }
   @media (min-width: 640px) {

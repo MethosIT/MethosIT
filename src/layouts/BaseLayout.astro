@@ -5,6 +5,7 @@ interface Props {
   title: string;
   description: string;
   noindex?: boolean;
+  showPrivacyLink?: boolean;
   lang?: "it" | "en";
   ogImage?: string;
   alternateIt?: string;
@@ -15,6 +16,7 @@ const {
   title,
   description,
   noindex = false,
+  showPrivacyLink = true,
   lang = "it",
   ogImage = "/images/hero.webp",
   alternateIt,
@@ -70,9 +72,9 @@ const privacyLabel = lang === "it" ? "Privacy" : "Privacy";
   <body>
     <a class="skip-link" href="#main-content">{lang === "it" ? "Vai al contenuto" : "Skip to content"}</a>
     <slot />
-    <div class="site-legal-footer">
+    {showPrivacyLink && <div class="site-legal-footer">
       <a href={privacyHref}>{privacyLabel}</a>
-    </div>
+    </div>}
     <script is:inline>
       document.addEventListener("click", (event) => {
         const origin = event.target;
